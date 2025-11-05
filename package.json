@@ -1,0 +1,23 @@
+{
+  "name": "job-listing-recommendation",
+  "scripts": {
+    "analyze": "bun run ./src/analyze.ts",
+    "scrape-jobs": "bun run ./src/scrape.ts",
+    "start": "bun run index.ts"
+  },
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-appwrite": "^20.3.0",
+    "ollama": "^0.6.2",
+    "puppeteer": "^24.28.0"
+  }
+}
